@@ -14,7 +14,7 @@ I love web development. All my best work is in private repos but check out my we
 
 &nbsp;
 - 🔭 I’m currently working on tooling for scalable eCommerce applications and infrastructure.
-- 🌱 I’m currently learning: that people love to distract themselves with AI.
-- 💬 Ask me about: react, typescript, strapi, python, and design patterns.
+- 🌱 I’m currently exploring C++ Game Development with the help of AI
+- 💬 Ask me about: Shepherd, react, typescript, python, and design patterns.
 - 💬 Ask my opinion on: Wix, WordPress, Webflow, squarespace, and other website creation apps. (I've tried most of them for market research)
 - 📫 How to reach me: Contact@KyleDiggs.com
